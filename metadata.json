@@ -1,0 +1,9 @@
+{
+  "name": "SSODL MBA Marketing Preparation",
+  "description": "A specialized AI study companion for the Symbiosis School of Online & Digital Learning (SSODL) MBA Marketing batch of July 2025.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
